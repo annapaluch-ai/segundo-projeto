@@ -1,0 +1,12 @@
+body{
+    background-color: cornflowerblue;
+
+h1{
+    color: bisque;
+    text-align: center;
+    font-size: 60px;
+}
+p{
+    color: aquamarine;
+    text-align: center;
+}
